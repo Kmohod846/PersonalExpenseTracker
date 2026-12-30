@@ -1,0 +1,14 @@
+
+# Java / Maven
+expense-tracker/target/
+expense-tracker/.mvn/
+
+# Local database credentials
+expense-tracker/src/main/resources/application.properties
+
+# VS Code
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
